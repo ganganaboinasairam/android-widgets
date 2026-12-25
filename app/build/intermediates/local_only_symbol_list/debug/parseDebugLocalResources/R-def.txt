@@ -1,0 +1,22 @@
+R_DEF: Internal format may change without notice
+local
+drawable ic_reset
+drawable stage1
+drawable stage2
+drawable stage3
+drawable water_button_disabled
+drawable water_button_enabled
+drawable widget_background
+id water_activity_timer
+id water_add
+id water_amount
+id water_avatar
+id water_count
+id water_mood
+id water_progress
+id water_reset
+id widget_title
+layout water_widget_layout
+layout widget_layout
+xml water_widget_info
+xml widget_info

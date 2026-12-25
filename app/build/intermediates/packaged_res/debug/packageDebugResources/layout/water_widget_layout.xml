@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="horizontal"
+    android:background="@drawable/widget_background"
+    android:padding="10dp">
+
+    <!-- LEFT: 30% - Avatar -->
+    <FrameLayout
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="3">
+
+        <ImageView
+            android:id="@+id/water_avatar"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:src="@drawable/stage3"
+            android:scaleType="fitCenter"
+            android:contentDescription="Hydration status" />
+
+        
+
+    </FrameLayout>
+
+    <!-- RIGHT: 70% - Water tracker -->
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="7"
+        android:orientation="vertical"
+        android:gravity="center_vertical"
+        android:paddingStart="10dp">
+
+        <!-- Heading + Reset icon -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="28dp"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="HYDRATION"
+                android:textColor="#8B9BB4"
+                android:textSize="11sp"
+                android:textStyle="bold"
+                android:letterSpacing="0.12" />
+
+            <ImageButton
+                android:id="@+id/water_reset"
+                android:layout_width="30dp"
+                android:layout_height="30dp"
+                android:background="@android:color/transparent"
+                android:src="@drawable/ic_reset"
+                android:tint="#AAB6C8"
+                android:padding="7dp"
+                android:scaleType="fitCenter"
+                android:contentDescription="Reset water progress" />
+
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/water_amount"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="0.00 L"
+            android:textColor="#FFFFFF"
+            android:textSize="25sp"
+            android:textStyle="bold"
+            android:layout_marginTop="2dp" />
+
+        <ProgressBar
+            android:id="@+id/water_progress"
+            style="?android:attr/progressBarStyleHorizontal"
+            android:layout_width="match_parent"
+            android:layout_height="9dp"
+            android:max="2000"
+            android:progress="0"
+            android:progressTint="#38BDF8"
+            android:progressBackgroundTint="#344054"
+            android:layout_marginTop="7dp" />
+
+        <TextView
+            android:id="@+id/water_count"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="0 / 2000 ml"
+            android:textColor="#AAB6C8"
+            android:textSize="11sp"
+            android:layout_marginTop="4dp" />
+
+        <TextView
+            android:id="@+id/water_mood"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Looking fresh!"
+            android:textColor="#7DD3FC"
+            android:textSize="12sp"
+            android:textStyle="bold"
+            android:layout_marginTop="5dp" />
+
+        <TextView
+            android:id="@+id/water_activity_timer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="00:00"
+            android:textColor="#FFFFFF"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_marginTop="5dp" />
+
+        <Button
+            android:id="@+id/water_add"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:text="+ 250 ml"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:layout_marginTop="8dp"
+            android:minHeight="52dp"
+            android:padding="4dp" />
+
+    </LinearLayout>
+
+</LinearLayout>

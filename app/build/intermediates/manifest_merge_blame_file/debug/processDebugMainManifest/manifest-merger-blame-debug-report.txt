@@ -1,0 +1,67 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.example.widget"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="23"
+9        android:targetSdkVersion="35" />
+10
+11    <application
+11-->C:\AndroidProjects\MyAndroidWidget\app\src\main\AndroidManifest.xml:4:5-38:19
+12        android:allowBackup="true"
+12-->C:\AndroidProjects\MyAndroidWidget\app\src\main\AndroidManifest.xml:5:9-35
+13        android:debuggable="true"
+14        android:extractNativeLibs="false"
+15        android:label="My Android Widget"
+15-->C:\AndroidProjects\MyAndroidWidget\app\src\main\AndroidManifest.xml:6:9-42
+16        android:theme="@android:style/Theme.Material.Light.NoActionBar" >
+16-->C:\AndroidProjects\MyAndroidWidget\app\src\main\AndroidManifest.xml:7:9-72
+17        <receiver
+17-->C:\AndroidProjects\MyAndroidWidget\app\src\main\AndroidManifest.xml:9:9-22:20
+18            android:name="com.example.widget.MyWidgetProvider"
+18-->C:\AndroidProjects\MyAndroidWidget\app\src\main\AndroidManifest.xml:10:13-45
+19            android:exported="true"
+19-->C:\AndroidProjects\MyAndroidWidget\app\src\main\AndroidManifest.xml:11:13-36
+20            android:label="My Android Widget" >
+20-->C:\AndroidProjects\MyAndroidWidget\app\src\main\AndroidManifest.xml:12:13-46
+21            <intent-filter>
+21-->C:\AndroidProjects\MyAndroidWidget\app\src\main\AndroidManifest.xml:14:13-16:29
+22                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+22-->C:\AndroidProjects\MyAndroidWidget\app\src\main\AndroidManifest.xml:15:17-84
+22-->C:\AndroidProjects\MyAndroidWidget\app\src\main\AndroidManifest.xml:15:25-81
+23            </intent-filter>
+24
+25            <meta-data
+25-->C:\AndroidProjects\MyAndroidWidget\app\src\main\AndroidManifest.xml:18:13-20:55
+26                android:name="android.appwidget.provider"
+26-->C:\AndroidProjects\MyAndroidWidget\app\src\main\AndroidManifest.xml:19:17-58
+27                android:resource="@xml/widget_info" />
+27-->C:\AndroidProjects\MyAndroidWidget\app\src\main\AndroidManifest.xml:20:17-52
+28        </receiver>
+29        <receiver
+29-->C:\AndroidProjects\MyAndroidWidget\app\src\main\AndroidManifest.xml:23:9-36:12
+30            android:name="com.example.widget.WaterWidgetProvider"
+30-->C:\AndroidProjects\MyAndroidWidget\app\src\main\AndroidManifest.xml:24:5-40
+31            android:exported="true"
+31-->C:\AndroidProjects\MyAndroidWidget\app\src\main\AndroidManifest.xml:25:5-28
+32            android:label="Hydration Companion" >
+32-->C:\AndroidProjects\MyAndroidWidget\app\src\main\AndroidManifest.xml:26:5-40
+33            <intent-filter>
+33-->C:\AndroidProjects\MyAndroidWidget\app\src\main\AndroidManifest.xml:14:13-16:29
+34                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+34-->C:\AndroidProjects\MyAndroidWidget\app\src\main\AndroidManifest.xml:15:17-84
+34-->C:\AndroidProjects\MyAndroidWidget\app\src\main\AndroidManifest.xml:15:25-81
+35            </intent-filter>
+36
+37            <meta-data
+37-->C:\AndroidProjects\MyAndroidWidget\app\src\main\AndroidManifest.xml:18:13-20:55
+38                android:name="android.appwidget.provider"
+38-->C:\AndroidProjects\MyAndroidWidget\app\src\main\AndroidManifest.xml:19:17-58
+39                android:resource="@xml/water_widget_info" />
+39-->C:\AndroidProjects\MyAndroidWidget\app\src\main\AndroidManifest.xml:20:17-52
+40        </receiver>
+41    </application>
+42
+43</manifest>

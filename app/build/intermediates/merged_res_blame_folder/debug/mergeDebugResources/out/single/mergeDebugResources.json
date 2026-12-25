@@ -1,0 +1,58 @@
+[
+    {
+        "merged": "C:\\Users\\ganga\\.gradle\\daemon\\8.9\\com.example.widget.app-debug-4:\\layout_water_widget_layout.xml.flat",
+        "source": "C:\\Users\\ganga\\.gradle\\daemon\\8.9\\com.example.widget.app-main-6:\\layout\\water_widget_layout.xml"
+    },
+    {
+        "merged": "C:\\Users\\ganga\\.gradle\\daemon\\8.9\\com.example.widget.app-debug-4:\\drawable_water_button_enabled.xml.flat",
+        "source": "C:\\Users\\ganga\\.gradle\\daemon\\8.9\\com.example.widget.app-main-6:\\drawable\\water_button_enabled.xml"
+    },
+    {
+        "merged": "C:\\Users\\ganga\\.gradle\\daemon\\8.9\\com.example.widget.app-debug-4:\\drawable-nodpi_stage1.png.flat",
+        "source": "C:\\Users\\ganga\\.gradle\\daemon\\8.9\\com.example.widget.app-main-6:\\drawable-nodpi\\stage1.png"
+    },
+    {
+        "merged": "C:\\Users\\ganga\\.gradle\\daemon\\8.9\\com.example.widget.app-debug-4:\\xml_widget_info.xml.flat",
+        "source": "C:\\Users\\ganga\\.gradle\\daemon\\8.9\\com.example.widget.app-main-6:\\xml\\widget_info.xml"
+    },
+    {
+        "merged": "C:\\Users\\ganga\\.gradle\\daemon\\8.9\\com.example.widget.app-debug-4:\\drawable-nodpi_stage2.png.flat",
+        "source": "C:\\Users\\ganga\\.gradle\\daemon\\8.9\\com.example.widget.app-main-6:\\drawable-nodpi\\stage2.png"
+    },
+    {
+        "merged": "C:\\Users\\ganga\\.gradle\\daemon\\8.9\\com.example.widget.app-debug-4:\\drawable-nodpi_stage3.png.flat",
+        "source": "C:\\Users\\ganga\\.gradle\\daemon\\8.9\\com.example.widget.app-main-6:\\drawable-nodpi\\stage3.png"
+    },
+    {
+        "merged": "C:\\Users\\ganga\\.gradle\\daemon\\8.9\\com.example.widget.app-debug-4:\\drawable_widget_background.xml.flat",
+        "source": "C:\\Users\\ganga\\.gradle\\daemon\\8.9\\com.example.widget.app-main-6:\\drawable\\widget_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\ganga\\.gradle\\daemon\\8.9\\com.example.widget.app-debug-4:\\drawable-nodpi_user_avatar.webp.flat",
+        "source": "C:\\Users\\ganga\\.gradle\\daemon\\8.9\\com.example.widget.app-main-6:\\drawable-nodpi\\user_avatar.webp"
+    },
+    {
+        "merged": "C:\\Users\\ganga\\.gradle\\daemon\\8.9\\com.example.widget.app-debug-4:\\drawable_water_button_disabled.xml.flat",
+        "source": "C:\\Users\\ganga\\.gradle\\daemon\\8.9\\com.example.widget.app-main-6:\\drawable\\water_button_disabled.xml"
+    },
+    {
+        "merged": "C:\\Users\\ganga\\.gradle\\daemon\\8.9\\com.example.widget.app-debug-4:\\xml_water_widget_info.xml.flat",
+        "source": "C:\\Users\\ganga\\.gradle\\daemon\\8.9\\com.example.widget.app-main-6:\\xml\\water_widget_info.xml"
+    },
+    {
+        "merged": "C:\\Users\\ganga\\.gradle\\daemon\\8.9\\com.example.widget.app-debug-4:\\drawable_avatar_bottom_fade.xml.flat",
+        "source": "C:\\Users\\ganga\\.gradle\\daemon\\8.9\\com.example.widget.app-main-6:\\drawable\\avatar_bottom_fade.xml"
+    },
+    {
+        "merged": "C:\\Users\\ganga\\.gradle\\daemon\\8.9\\com.example.widget.app-debug-4:\\drawable_ic_reset.xml.flat",
+        "source": "C:\\Users\\ganga\\.gradle\\daemon\\8.9\\com.example.widget.app-main-6:\\drawable\\ic_reset.xml"
+    },
+    {
+        "merged": "C:\\Users\\ganga\\.gradle\\daemon\\8.9\\com.example.widget.app-debug-4:\\layout_widget_layout.xml.flat",
+        "source": "C:\\Users\\ganga\\.gradle\\daemon\\8.9\\com.example.widget.app-main-6:\\layout\\widget_layout.xml"
+    },
+    {
+        "merged": "com.example.widget.app-debug-4:/layout_water_widget_layout.xml.flat",
+        "source": "com.example.widget.app-main-6:/layout/water_widget_layout.xml"
+    }
+]
